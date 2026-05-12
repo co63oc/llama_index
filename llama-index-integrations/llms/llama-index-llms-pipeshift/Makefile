@@ -13,6 +13,3 @@ lint:	## Run linters: pre-commit (black, ruff, codespell) and mypy
 TEST_FILE ?= tests
 test:	## Run tests via pytest.
 	poetry run pytest ${TEST_FILE}
-
-watch-docs:	## Build and watch documentation.
-	sphinx-autobuild docs/ docs/_build/html --open-browser --watch $(GIT_ROOT)/llama_index/

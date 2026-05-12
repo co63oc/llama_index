@@ -15,6 +15,3 @@ test:	## Run tests via pytest.
 
 integration_test:	## Run integration tests via pytest.
 	pytest tests/integration_tests
-
-watch-docs:	## Build and watch documentation.
-	sphinx-autobuild docs/ docs/_build/html --open-browser --watch $(GIT_ROOT)/llama_index/

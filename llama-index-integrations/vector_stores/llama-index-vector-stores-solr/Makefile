@@ -18,6 +18,3 @@ test-unit:  ## Run only tests without docker dependencies.
 
 testcov:  ## Run tests and output a coverage report.
 	pytest --cov=llama_index.vector_stores.solr --cov-config=pyproject.toml --cov-report=xml:coverage.xml --cov-report=term-missing --cov-branch tests
-
-watch-docs:	## Build and watch documentation.
-	sphinx-autobuild docs/ docs/_build/html --open-browser --watch $(GIT_ROOT)/llama_index/

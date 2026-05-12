@@ -15,6 +15,3 @@ typecheck:
 
 test:	## Run tests via pytest.
 	poetry run pytest tests
-
-watch-docs:	## Build and watch documentation.
-	sphinx-autobuild docs/ docs/_build/html --open-browser --watch $(GIT_ROOT)/llama_index/
